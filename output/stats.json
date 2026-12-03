@@ -1,7 +1,7 @@
 {
   "id": 1,
-  "updated_at": "2026-12-02T08:12:00",
-  "n_pending": 44,
+  "updated_at": "2026-12-03T12:55:29",
+  "n_pending": 40,
   "enabled": false,
   "gate_min_n": 30,
   "n_periods": 0,
@@ -22,8 +22,8 @@
   "ci_upper": null,
   "avg_excess": null,
   "avg_return": null,
-  "all_n": 145,
-  "all_hit_rate": 0.469,
+  "all_n": 159,
+  "all_hit_rate": 0.4403,
   "strong_n": 30,
   "strong_hit_rate": 0.4333
 }
