@@ -1,7 +1,7 @@
 {
   "id": 1,
-  "updated_at": "2026-12-08T00:11:27",
-  "n_pending": 40,
+  "updated_at": "2026-12-08T22:34:30",
+  "n_pending": 50,
   "enabled": false,
   "gate_min_n": 30,
   "n_periods": 0,
