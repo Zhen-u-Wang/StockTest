@@ -1,2 +1,2 @@
 date,idx_close,idx_ma60,idx_ret_20,market_on,gate_enabled,n_signals,model_version,updated_at
-2026-12-08,38976.81,44447.86966666666,-0.08744889014588908,False,False,9,lgb-v3,2026-12-08T22:34:28
+2026-12-09,38633.29,44305.3685,-0.12707234876172546,False,False,10,lgb-v3,2026-12-10T01:21:05
