@@ -1,6 +1,6 @@
 {
   "id": 1,
-  "updated_at": "2026-12-18T16:59:16",
+  "updated_at": "2026-12-21T20:22:23",
   "n_pending": 50,
   "enabled": false,
   "gate_min_n": 30,
@@ -22,8 +22,8 @@
   "ci_upper": null,
   "avg_excess": null,
   "avg_return": null,
-  "all_n": 253,
-  "all_hit_rate": 0.5296,
+  "all_n": 263,
+  "all_hit_rate": 0.5171,
   "strong_n": 30,
   "strong_hit_rate": 0.4333
 }
